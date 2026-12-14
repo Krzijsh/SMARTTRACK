@@ -1,3 +1,8 @@
+EMPLOYER AND ADMIN WEBSITE : https://smarttrackkk.site.je/SmartTrack_Complete/main-app/dashboard.php?page=rfid
+
+RFID-SCANNER WEBSITE: https://smarttrackkk.site.je/SmartTrack_Complete/rfid-scanner/
+
+
 SMARTTRACK RFID EMPLOYEE ATTENDANCE SYSTEM
 Organized project package
 
